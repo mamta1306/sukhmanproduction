@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Sukhman Production Barwala, Hisar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: { 400: '#f3c669', 500: '#dfa857', 600: '#c68d37' },
+            dark: { 900: '#0a0a0c', 800: '#121319' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#08090d] text-[#f1f3f9]">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-amber-600 to-amber-400 p-0.5 flex items-center justify-center">
+          <div class="w-full h-full bg-dark-900 rounded-full flex items-center justify-center">
+            <span class="text-amber-400 text-lg">📷</span>
+          </div>
+        </div>
+        <div>
+          <span class="text-xl font-extrabold uppercase text-white font-serif-title block leading-none">Sukhman</span>
+          <span class="text-[10px] tracking-[0.25em] text-gold-400 uppercase font-semibold block mt-1">Production</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-xs font-bold text-gray-300 hover:text-gold-400 uppercase">Home</a>
+        <a href="services.html" class="text-xs font-bold text-gray-300 hover:text-gold-400 uppercase">Services</a>
+        <a href="portfolio.html" class="text-xs font-bold text-gray-300 hover:text-gold-400 uppercase">Portfolio</a>
+        <a href="about.html" class="text-xs font-bold text-gray-300 hover:text-gold-400 uppercase">About Studio</a>
+        <a href="contact.html" class="text-xs font-bold text-gold-400 uppercase">Contact</a>
+      </nav>
+
+      <a href="tel:9991922442" class="px-5 py-2.5 rounded-full btn-gold text-xs uppercase font-bold">Call 9991922442</a>
+    </div>
+  </header>
+
+  <main class="pt-32 pb-20 max-w-7xl mx-auto px-4 space-y-16">
+    <div class="text-center space-y-4">
+      <span class="text-xs text-gold-400 uppercase font-bold tracking-widest">Connect With Us</span>
+      <h1 class="text-4xl sm:text-6xl font-extrabold font-serif-title text-white">
+        Book Your <span class="gold-gradient-text">Shoot</span>
+      </h1>
+      <p class="text-gray-400 text-sm max-w-xl mx-auto">Fill out the inquiry form or contact Founder Ajay directly on WhatsApp/Phone.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- Studio Location Card -->
+      <div class="lg:col-span-5 glass-card p-8 rounded-3xl gold-border space-y-6">
+        <h3 class="text-2xl font-bold font-serif-title text-white">Studio Office Details</h3>
+
+        <div class="space-y-4 text-sm text-gray-300">
+          <div>
+            <span class="text-xs text-gold-400 font-bold uppercase block">📍 Office Location</span>
+            <p class="font-semibold text-white mt-1">Near Bus Stand, Barwala, Hisar, Haryana</p>
+          </div>
+
+          <div>
+            <span class="text-xs text-gold-400 font-bold uppercase block">📞 Phone / WhatsApp</span>
+            <a href="tel:9991922442" class="font-extrabold text-white text-lg hover:text-gold-400 block mt-1">+91 9991922442</a>
+            <span class="text-xs text-gray-400">Founder: Ajay</span>
+          </div>
+
+          <div>
+            <span class="text-xs text-gold-400 font-bold uppercase block">⏰ Working Hours</span>
+            <p class="text-xs mt-1">Monday - Sunday: 9:00 AM - 8:00 PM</p>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-white/10">
+          <a href="https://wa.me/919991922442" target="_blank" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-full text-xs uppercase tracking-wider block text-center shadow-lg">
+            💬 Direct WhatsApp Message
+          </a>
+        </div>
+      </div>
+
+      <!-- Form Card -->
+      <div class="lg:col-span-7 glass-card p-8 rounded-3xl gold-border space-y-6">
+        <h3 class="text-2xl font-bold font-serif-title text-white">Send Shoot Inquiry</h3>
+
+        <div id="formSuccess" class="hidden p-6 bg-gold-500/10 rounded-2xl border border-gold-500/30 text-center space-y-2">
+          <h4 class="text-lg font-bold text-white">✔ Inquiry Sent!</h4>
+          <p class="text-xs text-gray-300">Opening WhatsApp to send your inquiry directly to Founder Ajay...</p>
+        </div>
+
+        <form id="bookingForm" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="text-xs font-bold uppercase text-gray-300 block mb-1">Your Name *</label>
+              <input type="text" id="name" required placeholder="e.g. Rahul Sharma" class="w-full bg-white/5 border border-white/10 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-gold-400">
+            </div>
+            <div>
+              <label class="text-xs font-bold uppercase text-gray-300 block mb-1">Phone Number *</label>
+              <input type="tel" id="phone" required placeholder="e.g. 9991922442" class="w-full bg-white/5 border border-white/10 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-gold-400">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="text-xs font-bold uppercase text-gray-300 block mb-1">Service Required *</label>
+              <select id="service" class="w-full bg-dark-900 border border-white/10 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-gold-400">
+                <option value="Wedding Shoot">Wedding Shoot</option>
+                <option value="Pre Wedding Shoot">Pre Wedding Shoot</option>
+                <option value="Maternity Shoot">Maternity Shoot</option>
+                <option value="Birthday Shoot">Birthday Shoot</option>
+                <option value="Baby Shoot">Baby Shoot</option>
+                <option value="Event Shoot">Event Shoot</option>
+                <option value="Commercial Shoot">Commercial Shoot</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-xs font-bold uppercase text-gray-300 block mb-1">Tentative Shoot Date</label>
+              <input type="date" id="date" class="w-full bg-white/5 border border-white/10 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-gold-400">
+            </div>
+          </div>
+
+          <div>
+            <label class="text-xs font-bold uppercase text-gray-300 block mb-1">Details / Notes</label>
+            <textarea id="message" rows="4" placeholder="Mention venue details, drone requirements, or album preferences..." class="w-full bg-white/5 border border-white/10 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-gold-400"></textarea>
+          </div>
+
+          <button type="submit" class="w-full btn-gold py-4 rounded-xl text-xs font-bold uppercase tracking-wider">
+            Submit Inquiry & Connect On WhatsApp
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <a href="https://wa.me/919991922442" target="_blank" class="whatsapp-float">💬 WhatsApp Chat</a>
+  <footer class="text-center text-xs text-gray-500 py-8 border-t border-white/10">
+    <p>© 2026 Sukhman Production. Barwala, Hisar. Phone: 9991922442</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

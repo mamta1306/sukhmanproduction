@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Gallery | Sukhman Production</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: { 400: '#f3c669', 500: '#dfa857', 600: '#c68d37' },
+            dark: { 900: '#0a0a0c', 800: '#121319' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#08090d] text-[#f1f3f9]">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-amber-600 to-amber-400 p-0.5 flex items-center justify-center">
+          <div class="w-full h-full bg-dark-900 rounded-full flex items-center justify-center">
+            <span class="text-amber-400 text-lg">📷</span>
+          </div>
+        </div>
+        <div>
+          <span class="text-xl font-extrabold uppercase text-white font-serif-title block leading-none">Sukhman</span>
+          <span class="text-[10px] tracking-[0.25em] text-gold-400 uppercase font-semibold block mt-1">Production</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-xs font-bold text-gray-300 hover:text-gold-400 uppercase">Home</a>
+        <a href="services.html" class="text-xs font-bold text-gray-300 hover:text-gold-400 uppercase">Services</a>
+        <a href="portfolio.html" class="text-xs font-bold text-gold-400 uppercase">Portfolio</a>
+        <a href="about.html" class="text-xs font-bold text-gray-300 hover:text-gold-400 uppercase">About Studio</a>
+        <a href="contact.html" class="text-xs font-bold text-gray-300 hover:text-gold-400 uppercase">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="px-5 py-2.5 rounded-full btn-gold text-xs uppercase font-bold">Book Shoot</a>
+    </div>
+  </header>
+
+  <main class="pt-32 pb-20 max-w-7xl mx-auto px-4 space-y-12">
+    <div class="text-center space-y-4">
+      <span class="text-xs text-gold-400 uppercase font-bold tracking-widest">Visual Excellence</span>
+      <h1 class="text-4xl sm:text-6xl font-extrabold font-serif-title text-white">
+        Our Photography <span class="gold-gradient-text">Portfolio</span>
+      </h1>
+      <p class="text-gray-400 text-sm max-w-xl mx-auto">Explore high-resolution showcase work by Founder Ajay and Sukhman Production team.</p>
+
+      <div class="flex flex-wrap justify-center gap-2 pt-4">
+        <button data-filter="all" class="filter-btn btn-gold px-5 py-2 rounded-full text-xs font-bold uppercase">All Shoots</button>
+        <button data-filter="wedding" class="filter-btn btn-glass px-5 py-2 rounded-full text-xs font-bold uppercase">Weddings</button>
+        <button data-filter="pre-wedding" class="filter-btn btn-glass px-5 py-2 rounded-full text-xs font-bold uppercase">Pre-Wedding</button>
+        <button data-filter="baby" class="filter-btn btn-glass px-5 py-2 rounded-full text-xs font-bold uppercase">Baby & Maternity</button>
+        <button data-filter="event" class="filter-btn btn-glass px-5 py-2 rounded-full text-xs font-bold uppercase">Event & Commercial</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="galleryGrid">
+      
+      <div data-category="wedding" class="gallery-card group relative h-80 rounded-2xl overflow-hidden glass-card gold-border cursor-pointer">
+        <img src="assets/images/hero_wedding.png" alt="Royal Wedding" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-transparent to-transparent opacity-80"></div>
+        <div class="absolute bottom-4 left-4 right-4">
+          <span class="text-[10px] text-gold-400 font-bold uppercase px-2 py-0.5 rounded bg-dark-900/80">Wedding</span>
+          <h3 class="text-lg font-bold text-white mt-1">Royal Varmala Ceremony</h3>
+          <p class="text-xs text-gray-400">Hisar Destination Wedding</p>
+        </div>
+      </div>
+
+      <div data-category="pre-wedding" class="gallery-card group relative h-80 rounded-2xl overflow-hidden glass-card gold-border cursor-pointer">
+        <img src="assets/images/pre_wedding.png" alt="Pre Wedding Outdoor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-transparent to-transparent opacity-80"></div>
+        <div class="absolute bottom-4 left-4 right-4">
+          <span class="text-[10px] text-gold-400 font-bold uppercase px-2 py-0.5 rounded bg-dark-900/80">Pre-Wedding</span>
+          <h3 class="text-lg font-bold text-white mt-1">Golden Hour Romance</h3>
+          <p class="text-xs text-gray-400">Outdoor Music Video Shoot</p>
+        </div>
+      </div>
+
+      <div data-category="baby" class="gallery-card group relative h-80 rounded-2xl overflow-hidden glass-card gold-border cursor-pointer">
+        <img src="assets/images/baby_maternity.png" alt="Baby Milestone" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-transparent to-transparent opacity-80"></div>
+        <div class="absolute bottom-4 left-4 right-4">
+          <span class="text-[10px] text-gold-400 font-bold uppercase px-2 py-0.5 rounded bg-dark-900/80">Baby & Maternity</span>
+          <h3 class="text-lg font-bold text-white mt-1">Newborn Cozy Studio Setup</h3>
+          <p class="text-xs text-gray-400">Sukhman Studio Barwala</p>
+        </div>
+      </div>
+
+      <div data-category="event" class="gallery-card group relative h-80 rounded-2xl overflow-hidden glass-card gold-border cursor-pointer">
+        <img src="assets/images/commercial_event.png" alt="Grand Stage Event" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-transparent to-transparent opacity-80"></div>
+        <div class="absolute bottom-4 left-4 right-4">
+          <span class="text-[10px] text-gold-400 font-bold uppercase px-2 py-0.5 rounded bg-dark-900/80">Event & Commercial</span>
+          <h3 class="text-lg font-bold text-white mt-1">Grand Stage Light Gala</h3>
+          <p class="text-xs text-gray-400">Hisar Cultural Show</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Modal Lightbox -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4">
+    <button id="closeModal" class="absolute top-6 right-6 text-white text-3xl font-bold p-2">✕</button>
+    <div class="max-w-4xl max-h-[85vh] rounded-2xl overflow-hidden border border-gold-500/30">
+      <img id="lightboxImg" src="" alt="Zoom View" class="w-full h-full object-contain">
+    </div>
+  </div>
+
+  <a href="https://wa.me/919991922442" target="_blank" class="whatsapp-float">💬 WhatsApp Chat</a>
+  <footer class="text-center text-xs text-gray-500 py-8 border-t border-white/10">
+    <p>© 2026 Sukhman Production. Barwala, Hisar. Phone: 9991922442</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
